@@ -1,6 +1,6 @@
 # BÀI TẬP 02 – XÂY DỰNG ỨNG DỤNG REACT NATIVE
 
-# SÂM STORE – ỨNG DỤNG BÁN TRANG SỨC VÀNG NAM
+# SÂM STORE – ỨNG DỤNG BÁN TRANG SỨC VÀNG 
 
 ## 1. Giới thiệu
 
