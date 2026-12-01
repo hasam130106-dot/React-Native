@@ -39,19 +39,19 @@ Bai03/
 
 ### Giao diện chính
 
-![Giao diện chính](images/giao-dien-chinh.png)
+<img width="328" height="641" alt="image" src="https://github.com/user-attachments/assets/94c90a2e-ae3f-4e48-a7c6-5e2a07bbd795" />
+
 
 ### Giao diện nhập ngày
 
-![Giao diện nhập ngày](images/nhap-ngay.png)
+<img width="329" height="640" alt="image" src="https://github.com/user-attachments/assets/cf9b916e-47a6-4fdb-8a3d-adfa9153b44e" />
+
 
 ### Giao diện hiển thị kết quả
 
-![Thông báo kết quả](images/ket-qua.png)
+<img width="292" height="79" alt="image" src="https://github.com/user-attachments/assets/564fa745-f919-4bee-ade9-c669e2f302a4" />
 
-### Giao diện khi nhập ngày không hợp lệ
 
-![Thông báo lỗi](images/thong-bao-loi.png)
 
 ## 6. Kết quả thực hiện
 
@@ -65,4 +65,4 @@ Bai03/
 
 ## 7. Link Expo
 
-Link chạy ứng dụng: DÁN LINK EXPO CỦA BẠN TẠI ĐÂY.
+https://snack.expo.dev/@sam79vs/dem-so-ngay
