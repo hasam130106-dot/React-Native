@@ -41,7 +41,8 @@ https://snack.expo.dev/@sam79vs/devicestateapp
 
 ### 5.3. Khi mất kết nối mạng
 
-![Mất kết nối mạng](images/matketnoi.png)
+<img width="324" height="523" alt="image" src="https://github.com/user-attachments/assets/8bc84ad7-a4b1-4ca2-9b30-ca5d1bc8329b" />
+
 
 ### 5.4. Lịch sử sự kiện
 
