@@ -64,4 +64,4 @@ Khôi phục:<img width="325" height="633" alt="image" src="https://github.com/u
 Ứng dụng thực hiện các chức năng quản lý ghi chú, lưu trữ dữ liệu, sao lưu và khôi phục dữ liệu theo yêu cầu bài thực hành.
 
 Link expo:https://snack.expo.dev/@sam79vs/notebookapp
-Link github: 
+Link github: https://github.com/hasam130106-dot/React-Native/tree/main/Bai04/Bt02
